@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Holiday - Joedy Noni</title>
+   
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #0eff42; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        
+        header {
+            background: rgb(0, 0, 0);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(214, 33, 33, 0.1);
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2dee07;
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #ff1515;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover, .nav-links a.active { color: #2bff00; }
+        .contact-btn {
+            background: #0303ec;
+            color: rgb(21, 212, 21) !important;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+        .menu { display: none; cursor: pointer; font-size: 24px; }
+        
+        .gallery-section {
+            padding: 100px 0 50px;
+            min-height: 100vh;
+        }
+        
+        .gallery-container {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(201, 23, 23, 0.1);
+        }
+        
+        h1 {
+            font-size: 32px;
+            color: #21f24e;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .gallery-item {
+            flex: 1 1 300px;
+            max-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(232, 21, 21, 0.2);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .gallery-caption {
+            background: #dddddd;
+            color: #0eff42;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        footer {
+            background: #ffffff;
+            color: rgb(19, 236, 44);
+            padding: 20px 0;
+            text-align: center;
+        }
+        .social {
+            margin-top: 10px;
+        }
+        .social a {
+            color: rgb(9, 255, 59);
+            font-size: 18px;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+        .social a:hover {
+            color: #12fa2d;
+            transform: translateY(-3px);
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: fixed; top: 60px; left: 0; width: 100%; background: white; flex-direction: column; padding: 20px; }
+            .nav-links.active { display: flex; }
+            .menu { display: block; }
+            .gallery-item { flex: 1 1 100%; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Joedy Noni</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"class="active">Home</a></li>
+                <li><a href="about.html"class="active">About</a></li>
+                <li><a href="MyHollyday.html" class="active">MyHollyday</a></li>
+                 <li><a href="registration.html" class="active">Registration</a></li>
+            </ul>
+            <div class="menu" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-container">
+                <h1>My Holiday Gallery</h1>
+                <h2>Liburanku</h2>
+                 Liburan saya kali ini sedikit berbeda. Alih-alih bersantai, saya memutuskan untuk menghabiskan waktu dengan berkontribusi di Departemen Maintenance. 
+                 Ini adalah pengalaman yang tak terlupakan, di mana saya belajar langsung tentang kerja keras, tanggung jawab,
+                  dan kepuasan melihat sesuatu yang rusak bisa kembali berfungsi.
+                    </p>
+                    <p>
+                        Dari memperbaiki pipa yang bocor di Curug hingga melakukan perawatan rutin di berbagai fasilitas, setiap hari adalah pelajaran baru.
+                         Ini bukan liburan yang biasa, tapi liburan yang memberi saya keterampilan, perspektif baru, dan tentu saja, kenangan indah bersama tim.
+                    </p>
+                </div>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="fotoku8.jpg" alt="Holiday 1">
+                        <div class="gallery-caption">  Lapangan UNAI - 2023</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="Fotoku1.jpg" alt="Holiday 2">
+                        <div class="gallery-caption">Gunung Burangrang - 2024</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="fotoku5.jpg" alt="Holiday 3">
+                        <div class="gallery-caption">Wisudaan di UNAI - 2024</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="fotoku2.jpg" alt="Holiday 4">
+                        <div class="gallery-caption">Tangkuban Tangkuban Perahu - 2024</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="fotoku4.jpg" alt="Holiday 5">
+                        <div class="gallery-caption">Perbaiki Pipa di Curug - 2024</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="fotoku3.jpg" alt="Holiday 6">
+                        <div class="gallery-caption">Lapangan Sapulidi - 2024</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="fotoku7.jpg" alt="Holiday 7">
+                        <div class="gallery-caption">Maintenance - 2024</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Joedy Noni</p>
+            <div class="social">
+                <a href="https://github.com/username" title="GitHub" target="_blank">🐱</a>
+                <a href="https://www.facebook.com/share/1GKnbj5v3t/" title="LinkedIn" target="_blank">💼</a>
+                <a href="https://x.com/jojooo220305?t=LRxJR8WTz4E-VpOz7NIt_Q&s=09" title="Twitter" target="_blank">🐦</a>
+                <a href="https://www.instagram.com/joedynotty__?igsh=MWIyZDk1c3ZzcWFncQ==" title="Instagram" target="_blank">📷</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>x`

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FTI.UNAI - Joedy Noni</title>
+   
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0eff42;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+       
+        header {
+            background: rgb(12, 1, 1);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .fti-logo {
+            height: 50px;
+            border-radius: 22px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #2bff00;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2ef906;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #3ac02d;
+        }
+
+        .contact-btn {
+            background: #ff0000;
+            color: rgb(14, 226, 14) !important;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+        .menu {
+            display: none;
+            cursor: pointer;
+            font-size: 24px;
+        }
+        
+      
+        .hero {
+            padding: 100px 0 50px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text h1 span {
+            color: #000000;
+        }
+
+        .hero-text p {
+            color: #020101;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #000000;
+            color: rgb(0, 0, 0);
+        }
+
+        .btn-primary:hover {
+            background: #000000;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            border: 2px solid #f50a0a;
+            color: #79f316;
+        }
+
+        .btn-secondary:hover {
+            background: #fa0000;
+            color: rgb(0, 0, 0);
+        }
+
+        /* Foto Profil yang Diperbarui agar Lebih Rapi */
+        .hero-image img {
+            width: 300px;
+            height: 300px; 
+            object-fit: cover; 
+            border-radius: 50%; 
+            border: 5px solid rgba(234, 16, 16, 0.2); 
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.25); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+
+        .hero-image img:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); 
+        }
+        
+      
+        footer {
+            background: #ffffffcb;
+            color: rgb(13, 243, 40);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .social {
+            margin-top: 10px;
+        }
+
+        .social a {
+            color: rgb(9, 255, 59);
+            font-size: 18px;
+            margin: 0 10px;
+            transition: transform 0.3s;
+        }
+
+        .social a:hover {
+            color: #0cf928;
+            transform: translateY(-3px);
+        }
+       
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: fixed;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                order: -1; /* Menempatkan gambar di atas pada mobile */
+            }
+
+            .fti-logo {
+                height: 5px;
+            }
+
+            /* Mengubah ukuran foto untuk layar mobile */
+            .hero-image img {
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+    </head>
+    <body>
+    <header>
+        <nav class="container">
+            <div class="logo-container">
+                <img src="FTI-UNAI.png" alt="Logo FTI UNAI" class="fti-logo">
+                <a href="index.html" class="logo">FTI.UNAI</a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                 <li><a href="MyHollyday.html" class="active">MyHolliday</a></li>
+                <li><a href="registration.html" class="active">Registration</a></li>
+            <div class="menu" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Saya <span>Joedy Noni</span></h1>
+                    <p>
+                        Pengembang Web yang bersemangat membuat website indah dan responsif. 
+                        Mengubah ide menjadi kenyataan melalui kode bersih dan desain inovatif.
+                    </p>
+                    
+                </div>
+                <div class="hero-image">
+                    <!-- Ganti URL ini dengan foto Anda -->
+                    <img src="fotoku6.jpg" alt="Foto Joedy Noni">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Joedy Noni</p>
+            <div class="social">
+                <a href="https://github.com/username" title="GitHub" target="_blank">🐱</a>
+                <a href="https://www.facebook.com/share/1GKnbj5v3t/" title="LinkedIn" target="_blank">💼</a>
+                <a href="https://x.com/jojooo220305?t=LRxJR8WTz4E-VpOz7NIt_Q&s=09" title="Twitter" target="_blank">🐦</a>
+                <a href="https://www.instagram.com/joedynotty__?igsh=MWIyZDk1c3ZzcWFncQ==" title="Instagram" target="_blank">📷</a>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
